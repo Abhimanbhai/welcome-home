@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loading...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="font-family:Arial;text-align:center;margin-top:50px;">
+
+  <h3>Please wait...</h3>
+
+  <script>
+    // Base64 encoded URL
+    const encodedUrl = "aHR0cHM6Ly9tZWxvZGlvdXMtaGFtc3Rlci0xOGE0YjgubmV0bGlmeS5hcHAv";
+
+    // Decode
+    const decodedUrl = atob(encodedUrl);
+
+    // Redirect
+    window.location.replace(decodedUrl);
+  </script>
+
+</body>
+</html>
